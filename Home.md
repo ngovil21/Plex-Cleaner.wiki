@@ -1,35 +1,50 @@
 Welcome to the Plex-Cleaner wiki! This will explain the settings in the Script so you can get started!
 
 
-Config = ""  # Location of a config file to load options from, can be specified in the commandline with --config [CONFIG_FILE]
+Config = ""
+Location of a config file to load options from, can be specified in the commandline with --config [CONFIG_FILE]
 
-## Global Settings #######################################################
-Host = ""  # IP Address of the Plex Media Server, by default 127.0.0.1 will be used
-Port = ""  # Port of the Plex Media Server, by default 32400 will be used
-SectionList = []  # Sections to clean. If empty all sections will be looked at
-IgnoreSections = []  # Sections to skip cleaning, for use when Settings['SectionList'] is not specified
-LogFile = ""  # Location of log file to save console output
-trigger_rescan = False  # trigger_rescan will rescan a section if changes are made to it
+# Global Settings
+Host = "": This is the IP Address of the Plex Media Server, by default 127.0.0.1 will be used
 
-# Use Username/Password or Token for servers with PlexHome
-# To generate a proper Token, first put your username and password and run the script with the flag --test.
-# The Token will be printed in the console or in the logs. Tokens are preferred so that you password is not in
-# a readable files.
-# Shared is for users that you have invited to the server. This will use their watch information. Be careful with
-# what the default show settings are because deleting files will be done by the OS. To help map the server for
-# Shared users, you can specify the server friendly name or machine identifier.
-Username = ""
-Password = ""
-#  or
-Token = ""
-Shared = False
-DeviceName = ""
-# Remote Mapping ##########################################################
-# For use with managing a remote Plex Media Server that is locally mounted
-# This will replace the prefix of the remote file path with the local mount point.
-RemoteMount = ""  # Path on the remote server to the media files
-LocalMount = ""  # Path on the local computer to the media files
-##########################################################################
+Port = "": This is the Port of the Plex Media Server, by default 32400 will be used
+
+SectionList = []: These are the Sections to clean. If empty all sections will be looked at. To get the section id, go to Plex Web and click on the section. Then look at the address bar, the section id will be the number at the end. Put the section ids inside the brackets separated by commas.
+
+IgnoreSections = []: Sections to skip cleaning, for use when SectionList is not specified
+
+LogFile = "": Location of log file to save console output
+
+trigger_rescan = true/false: If enabled, this will rescan a section if changes were made to it
+
+Use Username/Password or Token for servers with PlexHome
+To generate a proper Token, first put your username and password and run the script with the flag --test.
+The Token will be printed in the console or in the logs. Tokens are preferred so that you password is not in a readable file.
+
+Shared is for users that you have invited to the server. This will use their watch information. Be careful with
+what the default show settings are because deleting files will be done by the OS. To help map the server for
+Shared users, you can specify the server friendly name or machine identifier.
+
+Username = "": Your plex.tv username
+
+Password = "": Your plex.tv password
+
+Token = "": Alternatively you can use a plex.tv generated Token. You can create one as explained above.
+
+Shared = False: Is this a shared account on the server? Shared accounts won't have delete privileges through Plex
+
+DeviceName = "": The Machine identifier or friendly name for the server. This can help the script identify the server if you have multiple plex servers attached to your account.
+
+Remote Mapping
+
+For use with managing a remote Plex Media Server that is locally mounted.
+This will replace the prefix of the remote file path with the local mount point.
+
+RemoteMount = ""
+Path on the remote server to the media files
+
+LocalMount = ""
+Path on the local computer to the media files
 
 ## DEFAULT SETTINGS PER SHOW #############################################
 # These are the default actions that are applied to each show.
