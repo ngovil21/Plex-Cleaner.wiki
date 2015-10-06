@@ -1,7 +1,7 @@
 Welcome to the Plex-Cleaner wiki! This will explain the settings in the Script so you can get started!
 
 
-Config = ""
+`Config = ""`
 Location of a config file to load options from, can be specified in the commandline with --config [CONFIG_FILE]
 
 # Global Settings
