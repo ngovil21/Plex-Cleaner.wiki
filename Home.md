@@ -11,14 +11,14 @@ Port = "": This is the Port of the Plex Media Server, by default 32400 will be u
 
 SectionList = []: These are the Sections to clean. If empty all sections will be looked at. To get the section id, go to Plex Web and click on the section. Then look at the address bar, the section id will be the number at the end. Put the section ids inside the brackets separated by commas.
 
-IgnoreSections = []: Sections to skip cleaning, for use when SectionList is not specified
+IgnoreSections = []: Sections to skip cleaning, for use when *SectionList is not specified
 
 LogFile = "": Location of log file to save console output
 
 trigger_rescan = true/false: If enabled, this will rescan a section if changes were made to it
 
 Use Username/Password or Token for servers with PlexHome
-To generate a proper Token, first put your username and password and run the script with the flag --test.
+To generate a proper Token, first put your username and password and run the script with the flag *--test.
 The Token will be printed in the console or in the logs. Tokens are preferred so that you password is not in a readable file.
 
 Shared is for users that you have invited to the server. This will use their watch information. Be careful with
@@ -49,13 +49,13 @@ Path on the local computer to the media files
 #DEFAULT SETTINGS PER SHOW
 These are the default actions that are applied to each show.
 
-default_action can be set to 'delete','copy','move', 'keep'
-  delete' will delete the file from the system
-  'copy' will copy the file to the location given
-  'move' will move the file to the location given
-  'keep' will do nothing to the file
-  'flag' will do nothing to the file, but still keep track of stats
-default_action = 'flag'  # 'keep' | 'move' | 'copy' | 'delete' | 'flag'
+default_action can be set to 'delete','copy','move', 'keep'  
+  delete' will delete the file from the system  
+  'copy' will copy the file to the location given  
+  'move' will move the file to the location given  
+  'keep' will do nothing to the file  
+  'flag' will do nothing to the file, but still keep track of stats  
+default_action = 'flag'  # 'keep' | 'move' | 'copy' | 'delete' | 'flag'  
 
 plex_delete if set to True will use the Plex API to delete files instead of using system functions
   Useful for remote plex installations
@@ -70,9 +70,12 @@ cleanup_movie_folders if set to True will delete folders in movie section path t
 size in megabytes that is set in minimum_folder_size. This is used to cleanup orphaned movie folders when
 a movie file has been deleted by the script or through Plex. Only scanned sections will be affected.
 CAUTION: If you have Plex libraries that are in subdirectories of other libraries, the subdirectory may be deleted!
+
 cleanup_movie_folders = False
+
 minimum_folder_size is the size in megabytes under which a movie folder will be deleted, set to much less,
 than your smallest movie file. If you keep a large amount of extra feature files, this value may need to be adjusted
+
 minimum_folder_size = 30
 default_episodes will keep a certain number of episodes for a show
 If the number of episodes is greater than the default_episodes, older episodes will be deleted
