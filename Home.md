@@ -148,6 +148,13 @@ Profiles allow for customized settings based on Plex Collections. This allows ma
 First set the Profile here, then add the TV show to the collection in Plex.
 
 `Profiles = {
-    "Profile 1": {"episodes": 3, "watched": True, "minDays": 10, "action": "delete", "location": "/path/to/folder",
-                  "onDeck": True, "maxDays": 30, 'homeUsers': ''}
+    "Profile 1": {
+        "episodes": 3, 
+        "watched": True, 
+        "minDays": 10, 
+        "action": "delete", 
+        "location": "/path/to/folder",
+        "onDeck": True, 
+        "maxDays": 30,
+        "homeUsers": ""}
 }`
