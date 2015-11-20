@@ -36,4 +36,4 @@ Finally run this command:
 
 That's all there is.
 
-* This guide was adapted from [the installation instructions for PlexPy](https://github.com/drzoidberg33/plexpy/wiki/Installation) and was created by randybruder.
+\* This guide was adapted from [the installation instructions for PlexPy](https://github.com/drzoidberg33/plexpy/wiki/Installation) and was created by randybruder.
