@@ -1,1 +1,0 @@
-This guide was adapted from the installation instructions for PlexPy and was created by randybruder.
