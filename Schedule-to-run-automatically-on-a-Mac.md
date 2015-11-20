@@ -2,7 +2,7 @@ On Mac OSX, the best way to schedule a script to run everyday is through Launch 
 
 To create a Launch Agent you first have to create a plist file for the Daemon. In text edit copy and paste the following text:
 
-`<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
@@ -16,7 +16,7 @@ To create a Launch Agent you first have to create a plist file for the Daemon. I
     <key>StartInterval</key>
     <integer>300</integer>
 </dict>
-</plist>`
+</plist>
 
 Set `/usr/bin/python` to the actual path of your python application if different and change `/path/to/your/plexcleaner/PlexCleaner.py` to the actual full location of the PlexCleaner.py file on your computer.
 
@@ -29,6 +29,7 @@ Save this file as com.ngovil21.plexcleaner.plist on your Desktop, then in Termin
 If you are on Yosemite, you must also run the next two commands which require administrator privileges, if you're running a version before you can skip this step:
 
 `sudo chmod 0600 ~/Library/LaunchAgents/com.ngovil21.plexcleaner.plist
+
 sudo chown root ~/Library/LaunchAgents/com.ngovil21.plexcleaner.plist`
 
 Finally run this command:
